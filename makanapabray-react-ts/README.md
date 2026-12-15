@@ -71,7 +71,6 @@ src/
 
 ## Contoh komponen dengan props
 
-Syarat minimal tiga komponen yang memiliki props sudah dipenuhi. Beberapa contohnya:
 
 | Komponen | Props |
 |---|---|
